@@ -1,0 +1,5 @@
+interface:
+  display_name: "Demo-led Talking-head Video"
+  short_description: "16:9 product demo with presenter, captions, and brand story"
+  default_prompt: "Use $demo-led-talking-head-video to produce a 16:9 product-demo video with four localized scripts, native-language audio, an authorized square or circular presenter, evidence-led HyperFrames visuals, word-synchronized captions, branded opening and closing, and a validated final export."
+

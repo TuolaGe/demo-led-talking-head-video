@@ -1,0 +1,65 @@
+{
+  "example": "open-design-codex-team-16x9",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "timing_seconds": {
+    "declared": 48.303,
+    "rendered": 48.333333,
+    "silent_intro": 1.8,
+    "narration": 43.702833,
+    "silent_outro": 2.8
+  },
+  "presenter": {
+    "source_aspect_ratio": "1:1",
+    "display_width": 340,
+    "display_height": 340,
+    "right": 52,
+    "bottom": 56,
+    "inner_scale": 1.34,
+    "object_position": "50% 24%",
+    "visible_during_silent_intro": false,
+    "visible_during_silent_outro": false
+  },
+  "captions": {
+    "language": "en",
+    "groups": 73,
+    "words": 135,
+    "max_lines": 2,
+    "active_word_color": "lime",
+    "seek_safe": true
+  },
+  "brand_opening": {
+    "logos_matched_by": "visible optical center and mark area",
+    "open_design_vertical_offset_px": -28,
+    "generic_thin_circle_decoration": false,
+    "approved_frame_seconds": 0.9
+  },
+  "story": {
+    "frames": 10,
+    "arc": [
+      "brand reveal",
+      "hook",
+      "black box",
+      "visible workflow",
+      "ecosystem",
+      "intervention",
+      "team collaboration",
+      "reframe",
+      "CTA",
+      "Plugin Market close"
+    ]
+  },
+  "delivery": {
+    "codec": "H.264",
+    "audio_codec": "AAC",
+    "background_music": false
+  },
+  "safety": {
+    "credentials_included": false,
+    "voice_authorization_required": true,
+    "concept_demo_labeled": true
+  }
+}

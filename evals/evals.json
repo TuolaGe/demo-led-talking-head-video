@@ -1,0 +1,30 @@
+{
+  "skill_name": "demo-led-talking-head-video",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我们要做一条 50 秒左右的英文产品发布视频：16:9 产品演示是主画面，右下角放一个 1:1 数字人口播。先根据资料写稿和设计流程。",
+      "expected_output": "Creates Chinese, English, Japanese, and Spanish localized scripts; uses the hook-to-CTA story arc; distinguishes documentary product proof from clearly labeled concept demonstrations; and stops at the script approval gate.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "英文稿已通过。我有授权使用的个人音色，也有一张正脸半身照。请制作音频和 HeyGen 人物视频，但付费完整生成前先给我预览。",
+      "expected_output": "Separates native pronunciation from personal timbre, recommends the provider-master-to-Jianying-voice-conversion path, validates the portrait, creates a short representative avatar preview, and checks mouth and body motion before a full render.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "产品录屏和 1:1 人物视频都有了。请用 HyperFrames 做成 16:9 发布视频，加入品牌开场、Plugin Market 收尾和英文逐词高亮字幕。",
+      "expected_output": "Builds an evidence-led storyboard with varied product and editorial beats, keeps the presenter subordinate to the UI, uses transparent official logos, adds silent intro/outro holds and seek-safe word highlighting, then validates the final export.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "合成视频看起来不自然：人物一直不动，卡片排版太整齐，Open Design logo 后面还有黑底。",
+      "expected_output": "Diagnoses source presenter motion before styling, crops or regenerates instead of faking body movement, replaces opaque logo assets with transparent official files, and loosens the editorial card rhythm rather than applying a rigid repeated grid.",
+      "files": []
+    }
+  ]
+}
+
